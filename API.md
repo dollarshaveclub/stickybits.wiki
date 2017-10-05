@@ -21,7 +21,23 @@ Stickbits provides an open API for engineers to manage the state of Stickybits i
    -  `els`  `[array]`
    -  `instances`  `[array]`
       - `{object}`
-        -  TODO
+        -  `el`  `DOM node`
+        -  `parent`  `parent`
+        -  `props`  `{object}`
+            -  `target` `DOM element selector`
+            -  `noStyles` `boolean`
+            -  `offset` `number`
+            -  `parentClass` `string`
+            -  `scrollEl` `window || DOM element selector`
+            -  `stickyClass`  `string`
+            -  `stuckClass` `string`
+            -  `useStickyClasses`  `boolean`
+            -  `verticalPosition`  `string`
+            -  `positionVal`  computed `string`
+            -  `state`  `string`
+            -  `offset`  `number`
+            -  `stickyStart`  `number`
+            -  `stop`  `number` 
    -  `.definePosition`  `function`
    -  `.addInstance`  `function`
    -  `.getClosestParent`  `function`
