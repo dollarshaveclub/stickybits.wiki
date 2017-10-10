@@ -10,6 +10,6 @@ Stickybits is a plugin for managing sticky elements on web pages. It is inspired
 
 Please provide notes to this wiki. It is open to the Stickybits community! 
 
-This Wiki provides notes from Stickybits customer's who've provided insight into the plugin by either them or DSC team members. If you have ideas to improve or help with Stickybit's—file an [issue](https://github.com/dollarshaveclub/stickybits/issues), reach out to [DSC Engineering](https://twitter.com/DSCEngineering) or Jeff Wainwright on [twitter](https://twitter.com/yowainwright) or [email](mailto:yowainwright@gail.com).
+This Wiki provides notes from Stickybits customer's who've provided insight into the plugin by either them or DSC team members. If you have ideas to improve or help with Stickybit's—file an [issue](https://github.com/dollarshaveclub/stickybits/issues), reach out to [DSC Engineering](https://twitter.com/DSCEngineering) or Jeff Wainwright on [twitter](https://twitter.com/yowainwright) or [email](mailto:yowainwright@gmail.com).
 
 ----
