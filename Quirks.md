@@ -1,6 +1,6 @@
 # Stickybits Quirks 
 
-When trying to make Stickybits work for an application, there are ways that browsers and/or Stickybits have random weirdness. This weirdness may not affect the expected functionality of Stickybits. However, it can cause surprise. This page documents noted surprises by other engineers.
+When trying to make Stickybits work for an application, there are ways that browsers and/or Stickybits have random quirks. These quirks may not affect the expected functionality of Stickybits. However, it can cause surprise. This page documents quirks.
 
 ## Custom CSS Classes
 
