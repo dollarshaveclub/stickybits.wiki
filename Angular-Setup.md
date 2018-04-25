@@ -8,7 +8,7 @@ Written by @AsafAgranat [here](https://github.com/dollarshaveclub/stickybits/iss
 
 ## Example 1:
 
-Here's the code for a working directive in an angular-cli project:
+Here's the code for a working directive in an angular-cli project. Credit to [@Kondi](https://github.com/kondi) for including it first in this [Stackblitz](https://stackblitz.com/edit/angular-stickybits?file=app%2Fstickybits.directive.ts):
 
 1. Install StickyBits with npm or yarn as usual
 
@@ -48,7 +48,7 @@ And [an example on Stackblitz](https://stackblitz.com/edit/angular-stickybits-di
 
 ## Example 2:
 
-A more exhaustive directive. It exposes props from Stickybits as inputs, and it destroys itself.
+A more exhaustive directive. It exposes props from Stickybits as inputs, and it destroys itself. Credit to [@cyr-x](https://github.com/cyr-x) for writing it [in this Pastebin](https://pastebin.com/wLgDd1Rn)
 
 ```ts
 import { Directive, Input, Inject, PLATFORM_ID, SimpleChanges, ElementRef, AfterContentInit, OnChanges, OnDestroy } from "@angular/core";
