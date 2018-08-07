@@ -41,7 +41,7 @@ Stickbits provides an open API for engineers to manage the state of Stickybits i
    -  `.definePosition`  `function`
    -  `.addInstance`  `function`
    -  `.getClosestParent`  `function`
-   -  `.computeScrollOffsets  `function`
+   -  `.computeScrollOffsets`  `function`
    -  `.toggleClasses`  `function`
    -  `.removeClass`  `function`
    -  `.removeInstance`  `function`
