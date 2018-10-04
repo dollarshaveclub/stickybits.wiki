@@ -8,7 +8,7 @@ Written by @AsafAgranat [here](https://github.com/dollarshaveclub/stickybits/iss
 
 ## Example 1:
 
-Here's the code for a working directive in an angular-cli project. Credit to [@Kondi](https://github.com/kondi) for including it first in this [Stackblitz](https://stackblitz.com/edit/angular-stickybits?file=app%2Fstickybits.directive.ts):
+Here's the code for a working directive in an angular-cli project. Credit to [@Kondi](https://github.com/kondi) for including it first in this [Stackblitz](https://stackblitz.com/edit/angular-stickybits-ymmdhg):
 
 1. Install StickyBits with npm or yarn as usual
 
@@ -134,3 +134,4 @@ export class StickyBitsDirective implements AfterContentInit, OnChanges, OnDestr
     }
 }
 ```
+
