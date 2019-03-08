@@ -36,7 +36,7 @@ Although Stickybits is **not** a polyfill for `position: sticky`, it does rely o
 Here is an example if the comment above is not clear
 
 ```html
-<div class="parent>
+<div class="parent">
   <!-- the sticky element (.sticky-element-is-a-child-of-parent) depends on a specific parent to sticky correclty -->
   <div class="sticky-element-is-a-child-of-parent">
   </div>
@@ -47,7 +47,7 @@ This general principle becomes an issue in a few scenerios.
 When sticky elements are all within the same parent:
 
 ```html
-<div class="parent>
+<div class="parent">
   <div class="sticky-element-is-a-child-of-parent">
   </div>
   <div class="sticky-element-is-a-child-of-parent">
